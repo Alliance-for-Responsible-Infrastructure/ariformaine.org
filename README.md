@@ -1,3 +1,3 @@
 # ariformaine.org
 
-Forwards every address on ariformaine.org to the same address on www.stopthecmpline.com. DNS is at Squarespace; the Google Workspace email records there are separate, so leave them alone.
+ariformaine.org forwards to https://ariforme.org. Since Dec 29, 2026 the forwarding is a rule in Squarespace (Domains, ariformaine.org, Website, Domain forwarding), not this repository. This page only catches visitors whose DNS still points to GitHub Pages. The Google Workspace email records at Squarespace are separate, so leave them alone.
